@@ -22,17 +22,18 @@ try
 }
 catch (FormatException)
 {
-    Console.WriteLine("numbers!");
+    Console.WriteLine("numbers,duh!");
 }
 catch (OverflowException)
 {
-    Console.WriteLine("insufficient amount");
+    Console.WriteLine("It's too much!");
 }
 finally
 {
-    Console.WriteLine("finish");
+    Console.WriteLine("DONE!");
 }
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//Practice2
+//Practice2
 try
 {
     Console.Write("Enter hours: ");
